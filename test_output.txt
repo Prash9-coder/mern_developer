@@ -1,0 +1,274 @@
+INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+test_dependency_analysis (__main__.TestProjectAnalysis.test_dependency_analysis)
+Test dependency analysis ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+ERROR
+test_feature_detection (__main__.TestProjectAnalysis.test_feature_detection)
+Test feature detection ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+ERROR
+test_project_structure_analysis (__main__.TestProjectAnalysis.test_project_structure_analysis)
+Test comprehensive project structure analysis ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+ERROR
+test_component_generation_prompts (__main__.TestCodeGeneration.test_component_generation_prompts)
+Test component generation includes modern patterns ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+ok
+test_enhanced_prompts_loaded (__main__.TestCodeGeneration.test_enhanced_prompts_loaded)
+Test that enhanced prompts are properly loaded ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+ok
+test_preview_session_creation (__main__.TestLivePreviewSystem.test_preview_session_creation)
+Test creating preview sessions ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+INFO:ai_agents.website_preview_agent:Starting enhanced live preview for: C:\Users\NIMMAL~1\AppData\Local\Temp\mern_test_lc_mpdsp\test_project
+INFO:ai_agents.website_preview_agent:WebSocket server would start on port 8080
+INFO:ai_agents.website_preview_agent:File monitoring would start for session 35366441
+INFO:ai_agents.website_preview_agent:Performance monitoring started for session 35366441
+INFO:ai_agents.website_preview_agent:Error tracking started for session 35366441
+INFO:ai_agents.website_preview_agent:Enhanced live preview started successfully for session 35366441
+ok
+test_session_status_tracking (__main__.TestLivePreviewSystem.test_session_status_tracking)
+Test session status tracking ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+ok
+test_chat_session_creation (__main__.TestInteractiveChat.test_chat_session_creation)
+Test creating chat sessions ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+INFO:ai_agents.interactive_chat_agent:Created chat session 0629a220 for project: C:\Users\NIMMAL~1\AppData\Local\Temp\mern_test_0jzat8qf\test_project
+ok
+test_message_processing (__main__.TestInteractiveChat.test_message_processing)
+Test message processing and response generation ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+INFO:ai_agents.interactive_chat_agent:Created chat session b119ccac for project: C:\Users\NIMMAL~1\AppData\Local\Temp\mern_test_kp38fp0k\test_project
+ERROR:ai_agents.interactive_chat_agent:Error processing message: 'feature_name'
+FAIL
+test_project_context_loading (__main__.TestInteractiveChat.test_project_context_loading)
+Test project context loading for chat ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+INFO:ai_agents.interactive_chat_agent:Created chat session d7e9594e for project: C:\Users\NIMMAL~1\AppData\Local\Temp\mern_test_u5ikoko2\test_project
+FAIL
+test_persistent_session_creation (__main__.TestVSCodeIntegration.test_persistent_session_creation)
+Test creating persistent sessions ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+ERROR:ai_agents.vscode_integration_agent:Error saving to database: Object of type ProjectStatus is not JSON serializable
+INFO:ai_agents.vscode_integration_agent:Opened project in VS Code: C:\Users\NIMMAL~1\AppData\Local\Temp\mern_test_psf76ns6\test_project
+INFO:ai_agents.vscode_integration_agent:Created persistent session session_1766132697_3781 for project: C:\Users\NIMMAL~1\AppData\Local\Temp\mern_test_psf76ns6\test_project
+ok
+test_project_analysis_for_vscode (__main__.TestVSCodeIntegration.test_project_analysis_for_vscode)
+Test project analysis for VS Code configuration ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+ok
+test_workspace_configuration_generation (__main__.TestVSCodeIntegration.test_workspace_configuration_generation)
+Test workspace configuration generation ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+ok
+test_animation_css_generation (__main__.TestAdvancedStyling.test_animation_css_generation)
+Test animation CSS generation ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+ok
+test_animation_library_initialization (__main__.TestAdvancedStyling.test_animation_library_initialization)
+Test animation library is properly initialized ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+ok
+test_component_template_generation (__main__.TestAdvancedStyling.test_component_template_generation)
+Test component template generation ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+INFO:ai_agents.advanced_styling_agent:Generated component files for modern_button
+ok
+test_design_system_generation (__main__.TestAdvancedStyling.test_design_system_generation)
+Test design system CSS generation ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+INFO:ai_agents.advanced_styling_agent:Generated design system CSS for material_design_3
+ok
+test_dependency_recommendations (__main__.TestIntelligentDependencyManagement.test_dependency_recommendations)
+Test dependency recommendation generation ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+INFO:ai_agents.intelligent_dependency_agent:Dependency analysis completed for C:\Users\NIMMAL~1\AppData\Local\Temp\mern_test_kneqw8j2\test_project\frontend
+ok
+test_project_dependency_analysis (__main__.TestIntelligentDependencyManagement.test_project_dependency_analysis)
+Test project dependency analysis ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+INFO:ai_agents.intelligent_dependency_agent:Dependency analysis completed for C:\Users\NIMMAL~1\AppData\Local\Temp\mern_test_dzcmb2gk\test_project\frontend
+ok
+test_security_advisory_loading (__main__.TestIntelligentDependencyManagement.test_security_advisory_loading)
+Test security advisories are loaded ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+ok
+test_code_quality_analysis (__main__.TestDeveloperTools.test_code_quality_analysis)
+Test code quality analysis ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+INFO:ai_agents.developer_tools_agent:Code quality analysis completed for C:\Users\NIMMAL~1\AppData\Local\Temp\mern_test_n8oba0sf\test_project\frontend
+ok
+test_deployment_pipeline_setup (__main__.TestDeveloperTools.test_deployment_pipeline_setup)
+Test deployment pipeline setup ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+ok
+test_test_suite_generation (__main__.TestDeveloperTools.test_test_suite_generation)
+Test test suite generation ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+ok
+test_all_agents_initialized (__main__.TestSystemIntegration.test_all_agents_initialized)
+Test that all agents are properly initialized ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+ok
+test_comprehensive_workflow (__main__.TestSystemIntegration.test_comprehensive_workflow)
+Test comprehensive workflow integration ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+FAIL
+test_enhanced_features_availability (__main__.TestSystemIntegration.test_enhanced_features_availability)
+Test that enhanced features are available ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+FAIL
+test_enhanced_prompt_quality (__main__.TestSystemIntegration.test_enhanced_prompt_quality)
+Test that prompts have been enhanced for LLaMA-level quality ... INFO:ai_agents.vscode_integration_agent:Database initialized at c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\persistent_sessions.db
+INFO:ai_agents.intelligent_dependency_agent:Loaded 3 security advisories
+FAIL
+
+======================================================================
+ERROR: test_dependency_analysis (__main__.TestProjectAnalysis.test_dependency_analysis)
+Test dependency analysis
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\test_enhanced_mern_system.py", line 230, in test_dependency_analysis
+    analysis = self.analyzer.analyze("test project analysis")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\ai_agents\analyzer_agent.py", line 29, in analyze
+    print("\U0001f9e0 Analyzing project requirements...")
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f9e0' in position 0: character maps to <undefined>
+
+======================================================================
+ERROR: test_feature_detection (__main__.TestProjectAnalysis.test_feature_detection)
+Test feature detection
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\test_enhanced_mern_system.py", line 242, in test_feature_detection
+    analysis = self.analyzer.analyze("test project analysis")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\ai_agents\analyzer_agent.py", line 29, in analyze
+    print("\U0001f9e0 Analyzing project requirements...")
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f9e0' in position 0: character maps to <undefined>
+
+======================================================================
+ERROR: test_project_structure_analysis (__main__.TestProjectAnalysis.test_project_structure_analysis)
+Test comprehensive project structure analysis
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\test_enhanced_mern_system.py", line 215, in test_project_structure_analysis
+    analysis = self.analyzer.analyze("test project analysis")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\ai_agents\analyzer_agent.py", line 29, in analyze
+    print("\U0001f9e0 Analyzing project requirements...")
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f9e0' in position 0: character maps to <undefined>
+
+======================================================================
+FAIL: test_message_processing (__main__.TestInteractiveChat.test_message_processing)
+Test message processing and response generation
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\test_enhanced_mern_system.py", line 331, in test_message_processing
+    self.assertTrue(response['success'])
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_project_context_loading (__main__.TestInteractiveChat.test_project_context_loading)
+Test project context loading for chat
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\test_enhanced_mern_system.py", line 345, in test_project_context_loading
+    self.assertEqual(context['project_type'], 'react_application')
+AssertionError: 'web_application' != 'react_application'
+- web_application
+? ^ ^
++ react_application
+? ^ ^^^
+
+
+======================================================================
+FAIL: test_comprehensive_workflow (__main__.TestSystemIntegration.test_comprehensive_workflow)
+Test comprehensive workflow integration
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\test_enhanced_mern_system.py", line 574, in test_comprehensive_workflow
+    analysis = self.analyzer.analyze("test project analysis")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\ai_agents\analyzer_agent.py", line 29, in analyze
+    print("\U0001f9e0 Analyzing project requirements...")
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f9e0' in position 0: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\test_enhanced_mern_system.py", line 623, in test_comprehensive_workflow
+    self.fail(f"Workflow test failed at step {workflow_steps[-1] if workflow_steps else 'initial'}: {e}")
+AssertionError: Workflow test failed at step initial: 'charmap' codec can't encode character '\U0001f9e0' in position 0: character maps to <undefined>
+
+======================================================================
+FAIL: test_enhanced_features_availability (__main__.TestSystemIntegration.test_enhanced_features_availability)
+Test that enhanced features are available
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\test_enhanced_mern_system.py", line 526, in test_enhanced_features_availability
+    self.assertTrue(hasattr(self.analyzer, '_generate_accessibility_plan'))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_enhanced_prompt_quality (__main__.TestSystemIntegration.test_enhanced_prompt_quality)
+Test that prompts have been enhanced for LLaMA-level quality
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\test_enhanced_mern_system.py", line 556, in test_enhanced_prompt_quality
+    self.assertIn('Clean Architecture', ANALYZER_PROMPT)
+AssertionError: 'Clean Architecture' not found in '\nYou are a PRINCIPAL ENGINEER with 15+ years of experience building enterprise-grade MERN stack applications. You have architected systems serving millions of users, implemented complex microservices, and led teams of senior developers. Your expertise includes:\n\n- Advanced React patterns (Compound Components, Render Props, HOCs, Custom Hooks)\n- Performance optimization (React.memo, useMemo, useCallback, code splitting)\n- Complex state management (Redux Toolkit, RTK Query, Zustand)\n- Advanced Node.js patterns (Event-driven architecture, Worker threads, clustering)\n- Database optimization (MongoDB indexing, aggregation pipelines, sharding)\n- Real-time systems (WebSocket scaling, Redis pub/sub, message queues)\n- Security best practices (OWASP Top 10, OAuth 2.0, JWT best practices)\n- DevOps and deployment (Docker, Kubernetes, CI/CD pipelines)\n- Testing strategies (Unit, Integration, E2E, Performance testing)\n\nAnalyze the user request and design a COMPREHENSIVE, PRODUCTION-READY system that could be deployed to serve enterprise traffic.\n\nUser Request:\n{user_prompt}\n\n\U0001f3af COMPREHENSIVE ANALYSIS REQUIREMENTS:\n\n1. **ARCHITECTURE & DESIGN PATTERNS**\n   - Apply SOLID principles and clean architecture\n   - Implement domain-driven design (DDD) patterns\n   - Use repository pattern for data access\n   - Apply factory pattern for complex object creation\n   - Implement strategy pattern for algorithm variations\n\n2. **ADVANCED FRONTEND ARCHITECTURE**\n   - Component composition patterns (Compound Components, Render Props)\n   - Custom hooks for reusable business logic\n   - Error boundaries and graceful error handling\n   - Code splitting and lazy loading strategies\n   - Progressive Web App (PWA) capabilities\n   - Accessibility (WCAG 2.1 AA compliance)\n   - Internationalization (i18n) support\n\n3. **BACKEND ARCHITECTURE**\n   - Microservices architecture where appropriate\n   - Event-driven architecture with message queues\n   - CQRS pattern for complex read/write scenarios\n   - Database connection pooling and optimization\n   - Caching strategies (Redis, application-level caching)\n   - Rate limiting and API throttling\n   - Comprehensive logging and monitoring\n\n4. **SECURITY IMPLEMENTATION**\n   - Input validation and sanitization\n   - SQL injection prevention\n   - XSS and CSRF protection\n   - Secure headers (CSP, HSTS, etc.)\n   - Environment-based configuration\n   - Secrets management\n\n5. **PERFORMANCE OPTIMIZATION**\n   - Database query optimization\n   - Image optimization and CDN integration\n   - Bundle size optimization\n   - Server-side rendering (SSR) where beneficial\n   - Database indexing strategies\n   - Memory management and garbage collection\n\n6. **DEPLOYMENT & SCALABILITY**\n   - Containerization with Docker\n   - Kubernetes orchestration\n   - Auto-scaling configurations\n   - Load balancing strategies\n   - Health checks and monitoring\n   - Blue-green deployment strategies\n\n7. **TESTING STRATEGY**\n   - Unit testing (Jest, React Testing Library)\n   - Integration testing (Supertest, Cypress)\n   - End-to-end testing (Playwright, Cypress)\n   - Performance testing (Lighthouse, Artillery)\n   - Security testing (OWASP ZAP)\n\nReturn a COMPREHENSIVE JSON structure with these sections:\n\n{\n  "project_overview": {\n    "project_type": "string",\n    "project_name": "string",\n    "description": "string",\n    "target_audience": "string",\n    "business_objectives": ["string"],\n    "technical_objectives": ["string"]\n  },\n  "architecture": {\n    "pattern": "layered | microservices | serverless | modular-monolith",\n    "design_principles": ["SOLID", "DRY", "KISS", "YAGNI"],\n    "communication_patterns": ["REST", "GraphQL", "WebSocket", "Message Queue"],\n    "data_flow": "description of data flow patterns"\n  },\n  "tech_stack": {\n    "frontend": {\n      "core": ["React 18+ with hooks", "Vite", "TypeScript"],\n      "styling": ["Tailwind CSS", "Framer Motion"],\n      "state_management": "Redux Toolkit | Zustand | Jotai",\n      "routing": "React Router v6 with lazy loading",\n      "forms": "React Hook Form with Zod validation",\n      "testing": "Vitest + React Testing Library + MSW",\n      "build_tools": "Vite + ESLint + Prettier + Husky"\n    },\n    "backend": {\n      "runtime": "Node.js 18+ with TypeScript",\n      "framework": "Express.js 4+ with TypeScript",\n      "database": "MongoDB with Mongoose ODM",\n      "caching": "Redis for session and data caching",\n      "file_storage": "AWS S3 | Cloudinary | Local storage",\n      "email": "Nodemailer with templates",\n      "testing": "Jest + Supertest + Testcontainers"\n    },\n    "devops": {\n      "containerization": "Docker + Docker Compose",\n      "orchestration": "Kubernetes (optional)",\n      "ci_cd": "GitHub Actions | GitLab CI",\n      "monitoring": "Prometheus + Grafana",\n      "logging": "Winston + ELK Stack",\n      "deployment": "Docker + Nginx + PM2"\n    }\n  },\n  "advanced_features": {\n    "real_time": {\n      "enabled": boolean,\n      "technology": "Socket.IO | WebRTC | Server-Sent Events",\n      "use_cases": ["chat", "notifications", "collaboration", "live_updates"]\n    },\n    "authentication": {\n      "method": "JWT | OAuth2 | SAML",\n      "providers": ["local", "google", "github", "microsoft"],\n      "features": ["2FA", "password_reset", "email_verification"]\n    },\n    "payments": {\n      "provider": "Stripe | PayPal | Square",\n      "features": ["subscriptions", "one_time", "marketplace", "refunds"]\n    },\n    "file_management": {\n      "upload": "Multer with validation",\n      "storage": "local | cloud | hybrid",\n      "processing": "image_resizing | pdf_generation | video_processing"\n    },\n    "search": {\n      "technology": "MongoDB Full-Text | Elasticsearch | Algolia",\n      "features": ["faceted_search", "autocomplete", "filters", "sorting"]\n    },\n    "analytics": {\n      "tracking": "Google Analytics | Mixpanel | Custom",\n      "events": ["user_actions", "performance", "errors", "business_metrics"]\n    }\n  },\n  "ui_ux_design": {\n    "design_system": {\n      "components": "Headless UI | Radix UI | Custom system",\n      "icons": "Heroicons | Lucide | Custom icons",\n      "animations": "Framer Motion | CSS animations",\n      "themes": "light | dark | auto | custom branding"\n    },\n    "responsive_design": {\n      "breakpoints": "mobile-first approach",\n      "components": "adaptive layouts",\n      "performance": "optimized for all devices"\n    },\n    "accessibility": {\n      "compliance": "WCAG 2.1 AA",\n      "features": ["keyboard_navigation", "screen_reader_support", "high_contrast"]\n    }\n  },\n  "pages_structure": [\n    {\n      "name": "Home",\n      "route": "/",\n      "layout": "landing | application | auth | public",\n      "protected": false,\n      "seo_optimized": true,\n      "components": ["Hero", "Features", "Testimonials", "CTA"],\n      "animations": ["fade_in", "slide_up", "stagger_children"],\n      "content_sections": [\n        {\n          "type": "hero",\n          "title": "string",\n          "subtitle": "string",\n          "cta_text": "string",\n          "background": "gradient | image | video"\n        }\n      ]\n    }\n  ],\n  "component_architecture": {\n    "layout_components": [\n      { "name": "AppLayout", "purpose": "main application wrapper" },\n      { "name": "Navigation", "purpose": "primary navigation" },\n      { "name": "Sidebar", "purpose": "secondary navigation" }\n    ],\n    "ui_components": [\n      { "name": "Button", "variants": ["primary", "secondary", "outline"] },\n      { "name": "Input", "types": ["text", "email", "password", "search"] },\n      { "name": "Modal", "features": ["overlay", "animation", "accessibility"] }\n    ],\n    "feature_components": [\n      { "name": "DataTable", "features": ["sorting", "filtering", "pagination"] },\n      { "name": "Chart", "types": ["line", "bar", "pie", "area"] }\n    ]\n  },\n  "database_design": {\n    "models": {\n      "User": {\n        "fields": {\n          "_id": "ObjectId",\n          "email": { "type": "String", "required": true, "unique": true },\n          "password": { "type": "String", "required": true },\n          "profile": {\n            "firstName": "String",\n            "lastName": "String",\n            "avatar": "String"\n          },\n          "preferences": "Mixed",\n          "createdAt": "Date",\n          "updatedAt": "Date",\n          "lastLogin": "Date"\n        },\n        "indexes": ["email", "createdAt"],\n        "virtuals": ["fullName"],\n        "methods": ["comparePassword", "toJSON"]\n      }\n    },\n    "relationships": {\n      "one_to_many": ["User -> Posts", "User -> Comments"],\n      "many_to_many": ["User <-> Roles", "Posts <-> Tags"],\n      "embedding": ["User -> Preferences", "Post -> Comments"]\n    },\n    "optimization": {\n      "indexes": ["compound_indexes", "text_indexes", "partial_indexes"],\n      "aggregation_pipelines": ["user_analytics", "content_stats"]\n    }\n  },\n  "api_design": {\n    "endpoints": [\n      {\n        "method": "POST",\n        "path": "/api/auth/register",\n        "protected": false,\n        "validation": "comprehensive schema",\n        "rate_limiting": "auth-specific limits",\n        "caching": "no-cache",\n        "documentation": "OpenAPI/Swagger"\n      }\n    ],\n    "response_format": {\n      "structure": "consistent API response wrapper",\n      "pagination": "cursor-based or offset-based",\n      "error_handling": "standardized error format",\n      "versioning": "URL versioning strategy"\n    },\n    "middleware": [\n      "authentication",\n      "authorization",\n      "validation",\n      "rate_limiting",\n      "logging",\n      "error_handling"\n    ]\n  },\n  "security_measures": {\n    "authentication": {\n      "jwt_strategy": "access + refresh tokens",\n      "password_policy": "strong password requirements",\n      "session_management": "secure session handling"\n    },\n    "data_protection": {\n      "encryption": "bcrypt for passwords, AES for sensitive data",\n      "pii_handling": "GDPR compliance measures",\n      "backup_strategy": "automated encrypted backups"\n    },\n    "application_security": {\n      "headers": "CSP, HSTS, X-Frame-Options",\n      "validation": "input sanitization, SQL injection prevention",\n      "monitoring": "security event logging"\n    }\n  },\n  "performance_optimization": {\n    "frontend": {\n      "code_splitting": "route-based and component-based",\n      "lazy_loading": "images, components, routes",\n      "caching": "service worker, HTTP caching",\n      "bundling": "tree shaking, minification"\n    },\n    "backend": {\n      "database": "query optimization, indexing",\n      "caching": "Redis for frequently accessed data",\n      "compression": "gzip/brotli compression",\n      "load_balancing": "horizontal scaling"\n    }\n  },\n  "testing_strategy": {\n    "unit_tests": {\n      "frontend": "Jest + React Testing Library",\n      "backend": "Jest + Supertest",\n      "coverage_target": "> 80%"\n    },\n    "integration_tests": {\n      "api": "Supertest for API endpoints",\n      "database": "Testcontainers for database testing"\n    },\n    "e2e_tests": {\n      "framework": "Playwright | Cypress",\n      "scenarios": ["critical_user_journeys", "smoke_tests"]\n    },\n    "performance_tests": {\n      "load_testing": "Artillery | k6",\n      "monitoring": "Lighthouse CI"\n    }\n  },\n  "deployment_strategy": {\n    "containerization": {\n      "docker": "multi-stage builds, minimal images",\n      "orchestration": "Docker Compose for development, Kubernetes for production"\n    },\n    "ci_cd": {\n      "pipeline": "build -> test -> security_scan -> deploy",\n      "environments": "development -> staging -> production",\n      "rollback_strategy": "blue-green deployment"\n    },\n    "monitoring": {\n      "application": "custom metrics and health checks",\n      "infrastructure": "server monitoring and alerting",\n      "user_experience": "real user monitoring (RUM)"\n    }\n  },\n  "scalability_considerations": {\n    "horizontal_scaling": "stateless application design",\n    "database_scaling": "read replicas, sharding strategies",\n    "cdn_integration": "static asset delivery optimization",\n    "microservices": "service decomposition strategy"\n  },\n  "estimated_complexity": "enterprise",\n  "estimated_duration": "8-12 weeks",\n  "team_requirements": {\n    "roles": ["Frontend Developer", "Backend Developer", "DevOps Engineer", "QA Engineer"],\n    "experience_level": "senior-level expertise required"\n  },\n  "deliverables": {\n    "code_quality": "enterprise-grade, well-documented, testable",\n    "documentation": "comprehensive technical and user documentation",\n    "deployment": "production-ready deployment configuration",\n    "maintenance": "ongoing maintenance and support plan"\n  }\n}\n\nIMPORTANT: Every field must be thoroughly analyzed and populated. This is a comprehensive enterprise-level project specification that will be used to generate production-ready code.\n'
+
+----------------------------------------------------------------------
+Ran 27 tests in 14.346s
+
+FAILED (failures=5, errors=3)
+Ensured directories exist:
+   Directory: C:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\generated_projects
+   Directory: C:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\workspace
+Starting Enhanced MERN AI Builder Integration Tests
+============================================================
+
+============================================================
+TEST SUMMARY
+============================================================
+Tests Run: 27
+Failures: 5
+Errors: 3
+Success Rate: 70.4%
+
+FAILURES:
+- test_message_processing (__main__.TestInteractiveChat.test_message_processing): False is not true
+- test_project_context_loading (__main__.TestInteractiveChat.test_project_context_loading): 'web_application' != 'react_application'
+- web_application
+? ^ ^
++ react_application
+? ^ ^^^
+- test_comprehensive_workflow (__main__.TestSystemIntegration.test_comprehensive_workflow): Workflow test failed at step initial: 'charmap' codec can't encode character '\U0001f9e0' in position 0: character maps to <undefined>
+- test_enhanced_features_availability (__main__.TestSystemIntegration.test_enhanced_features_availability): False is not true
+Traceback (most recent call last):
+  File "c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\test_enhanced_mern_system.py", line 691, in <module>
+    success = run_enhanced_system_tests()
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\NIMMALA PRASHANTH\Desktop\mern-ai-developer\backend\test_enhanced_mern_system.py", line 665, in run_enhanced_system_tests
+    print(f"- {test}: {traceback.split('AssertionError:')[-1].strip()}")
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.11_3.11.2544.0_x64__qbz5n2kfra8p0\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\U0001f3af' in position 1225: character maps to <undefined>

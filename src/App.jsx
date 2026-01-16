@@ -47,7 +47,8 @@ function App() {
         console.log('🔄 Attempting WebSocket connection...')
         
         try {
-            const socket = new WebSocket('ws://127.0.0.1:5000/ws')
+            const wsProtocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:'
+            const socket = new WebSocket(`${wsProtocol}//${window.location.host}/ws`)
             wsRef.current = socket
 
             socket.onopen = () => {
